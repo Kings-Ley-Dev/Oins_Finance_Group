@@ -1,6 +1,6 @@
-import { Outlet } from "react-router-dom";
+import { Outlet } from "react-router-dom"; 
 import {
-  LayoutDashboard, Users, Briefcase, ArrowDownToLine, ArrowUpFromLine,
+  LayoutDashboard, Users, Briefcase, ArrowDownToLine, ArrowUpFromLine, 
   FileCheck2, ScrollText, SlidersHorizontal, Settings as Cog,
 } from "lucide-react";
 import Sidebar from "@/components/common/Sidebar";
@@ -9,7 +9,7 @@ import Header from "@/components/common/Header";
 const ADMIN_NAV = [
   { group: "Control", items: [{ to: "/admin", label: "Dashboard", icon: LayoutDashboard, end: true }] },  
   { group: "Management", items: [
-    { to: "/admin/users", label: "Users", icon: Users },  
+    { to: "/admin/users", label: "Users", icon: Users },
     { to: "/admin/investments", label: "Investments", icon: Briefcase },
   ]},
   { group: "Payments", items: [
