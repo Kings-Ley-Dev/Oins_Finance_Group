@@ -1,7 +1,7 @@
-import api from "./axiosInstance";  
+import api from "./axiosInstance";
 
-export const investmentApi = {
-  plans: () => api.get("/investments/plans"),
+export const investmentApi = { 
+  plans: () => api.get("/investments/plans"), 
   summary: () => api.get("/investments/summary"),
   portfolio: () => api.get("/investments/portfolio"),
   earnings: () => api.get("/investments/earnings"),
