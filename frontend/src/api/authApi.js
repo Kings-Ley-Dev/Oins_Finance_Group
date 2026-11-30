@@ -1,7 +1,7 @@
-import api from "./axiosInstance";  
+import api from "./axiosInstance";
 
-export const authApi = {
-  login: (payload) => api.post("/auth/login", payload),
+export const authApi = { 
+  login: (payload) => api.post("/auth/login", payload), 
   register: (payload) => api.post("/auth/register", payload),
   adminRegister: (payload) => api.post("/auth/admin/register", payload),
   verifyEmail: (payload) => api.post("/auth/verify-email", payload),
