@@ -1,4 +1,4 @@
-const TONES = {
+const TONES = {  
   gold: "border-gold-deep/40 bg-charcoal/60 text-gold",
   cream: "border-cocoa/15 bg-cream-200 text-cocoa",
   success: "border-emerald-500/30 bg-emerald-500/10 text-emerald-300",
