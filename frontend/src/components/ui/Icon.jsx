@@ -1,5 +1,5 @@
-import {
-  ShieldCheck,
+import { 
+  ShieldCheck, 
   Vault,
   Scissors,
   DoorOpen,
