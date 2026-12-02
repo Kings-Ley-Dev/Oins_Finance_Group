@@ -1,7 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import { FINAL_CTA } from "@/lib/site";
-import Button from "@/components/ui/Button";
-import Badge from "@/components/ui/Badge";
+import Button from "@/components/ui/Button"; 
+import Badge from "@/components/ui/Badge"; 
 
 export default function FinalCTA() {  
   const c = FINAL_CTA; 
