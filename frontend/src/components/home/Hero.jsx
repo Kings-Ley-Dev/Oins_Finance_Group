@@ -1,6 +1,6 @@
-import { ArrowRight } from "lucide-react";  
+import { ArrowRight } from "lucide-react";
 import { HERO, STATS } from "@/lib/site";
-import Button from "@/components/ui/Button";
+import Button from "@/components/ui/Button"; 
 import Badge from "@/components/ui/Badge";
 import Icon from "@/components/ui/Icon";
 
