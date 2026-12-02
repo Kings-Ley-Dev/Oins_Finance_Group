@@ -1,5 +1,5 @@
-import { WHY } from "@/lib/site";  
-import Icon from "@/components/ui/Icon";
+import { WHY } from "@/lib/site";
+import Icon from "@/components/ui/Icon";  
 
 function FeatureCard({ f, large }) {
   return (
