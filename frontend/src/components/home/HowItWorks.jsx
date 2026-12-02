@@ -1,5 +1,5 @@
-import { ArrowRight } from "lucide-react";  
-import { STEPS } from "@/lib/site";
+import { ArrowRight } from "lucide-react";
+import { STEPS } from "@/lib/site"; 
 import Icon from "@/components/ui/Icon";
 
 export default function HowItWorks() {
