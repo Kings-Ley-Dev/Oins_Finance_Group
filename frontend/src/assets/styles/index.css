@@ -4,11 +4,11 @@
 
 @layer base {
   :root {
-    color-scheme: dark;
+    color-scheme: dark; 
   }
 
   html {
-    scroll-behavior: smooth; 
+    scroll-behavior: smooth;  
   }
 
   body {
