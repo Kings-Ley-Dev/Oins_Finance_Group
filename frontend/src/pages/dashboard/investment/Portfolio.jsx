@@ -9,7 +9,7 @@ import { useDashboardStore } from "@/store/dashboardStore";
 import { formatUSD } from "@/utils/formatters";
 
 export default function Portfolio() {
-  const { status, error, balance, portfolio, load } = useDashboardStore();
+  const { status, error, balance, portfolio, load } = useDashboardStore(); 
   useEffect(() => { load(); }, []); // eslint-disable-line
 
   const totalAccrued = portfolio.reduce((s, p) => s + p.accrued, 0);
