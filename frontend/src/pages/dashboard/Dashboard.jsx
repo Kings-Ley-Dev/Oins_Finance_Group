@@ -6,13 +6,13 @@ import InvestmentGrowthChart from "@/components/dashboard/InvestmentGrowthChart"
 import { Loading, ErrorState, Empty } from "@/components/dashboard/DataState";
 import Card, { CardHeader, CardBody } from "@/components/ui/Card";
 import Badge from "@/components/ui/Badge";
-import Button from "@/components/ui/Button";
+import Button from "@/components/ui/Button"; 
 import Icon from "@/components/ui/Icon";
 import { useAuthStore } from "@/store/authStore";
 import { useDashboardStore } from "@/store/dashboardStore";
 import { formatUSD, formatDate } from "@/utils/formatters";
 
-const statusTone = { completed: "success", pending: "warning", failed: "danger" };
+const statusTone = { completed: "success", pending: "warning", failed: "danger" }; 
 
 export default function Dashboard() {
   const user = useAuthStore((s) => s.user);
