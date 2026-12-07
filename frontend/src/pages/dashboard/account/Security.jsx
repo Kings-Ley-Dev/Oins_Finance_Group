@@ -3,7 +3,7 @@ import { DashboardPage } from "@/components/dashboard/StatCard";
 import Card, { CardHeader, CardBody } from "@/components/ui/Card";
 import Input from "@/components/ui/Input";
 import Button from "@/components/ui/Button";
-import Badge from "@/components/ui/Badge";
+import Badge from "@/components/ui/Badge"; 
 import { useUiStore } from "@/store/uiStore";
 
 export default function Security() {
