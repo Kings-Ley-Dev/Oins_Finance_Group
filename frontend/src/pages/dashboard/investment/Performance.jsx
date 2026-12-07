@@ -1,4 +1,4 @@
-import { useEffect } from "react"; 
+import { useEffect } from "react";
 import { DashboardPage, StatCard } from "@/components/dashboard/StatCard";
 import { Loading, ErrorState, Empty } from "@/components/dashboard/DataState";
 import Card, { CardHeader, CardBody } from "@/components/ui/Card";
