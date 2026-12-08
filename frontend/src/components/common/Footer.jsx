@@ -5,7 +5,7 @@ import { FOOTER } from "@/lib/site";
 function Column({ title, links }) {
   return (
     <div>
-      <h4 className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-gold">  
+      <h4 className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-gold">
         {title}
       </h4> 
       <ul className="space-y-2.5"> 
