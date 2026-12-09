@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-const VARIANTS = { 
+const VARIANTS = {
   primary:
     "bg-gold-gradient text-ink-900 font-semibold shadow-gold hover:brightness-105 hover:shadow-[0_14px_48px_-10px_rgba(230,194,90,0.55)]",
   secondary:
@@ -8,7 +8,7 @@ const VARIANTS = {
   outline:
     "bg-transparent text-gold border border-gold-deep/60 hover:bg-gold/10 hover:border-gold",
   ghost: "bg-transparent text-parchment/80 hover:text-gold",
-  dark: "bg-cocoa text-cream hover:bg-cocoa/90",  
+  dark: "bg-cocoa text-cream hover:bg-cocoa/90",
 };
 
 const SIZES = {
