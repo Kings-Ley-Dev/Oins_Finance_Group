@@ -1,10 +1,10 @@
-import { 
-  ShieldCheck, 
+import {
+  ShieldCheck,
   Vault,
   Scissors,
   DoorOpen,
   StarHalf,
-  UserPlus,  
+  UserPlus,
   ListChecks,
   TrendingUp,
   Wallet,
