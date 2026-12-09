@@ -1,4 +1,4 @@
-import { forwardRef } from "react"; 
+import { forwardRef } from "react";
 
 const Input = forwardRef(function Input(
   { label, error, hint, className = "", id, icon = null, ...rest },
