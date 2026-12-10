@@ -1,4 +1,4 @@
-# Oins Finance - Architecture
+# Oins Finance - Architecture  
 
 ## Overview
 A MERN investment platform. HTTP web traffic is decoupled from the daily
