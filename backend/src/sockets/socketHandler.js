@@ -1,7 +1,7 @@
-import { Server } from "socket.io";   
-import jwt from "jsonwebtoken";    
+import { Server } from "socket.io";
+import jwt from "jsonwebtoken";
 
-let io = null;  
+let io = null;
 
 // Attaches Socket.IO to the HTTP server, authenticates each connection with the
 // same JWT used for the REST API, and joins each user to a private room.
