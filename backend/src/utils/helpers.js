@@ -1,4 +1,4 @@
-import crypto from "crypto";  
+import crypto from "crypto";
 
 // Human-friendly unique reference, e.g. OINS-7F3K9A2B
 export function genReference(prefix = "OINS") {
