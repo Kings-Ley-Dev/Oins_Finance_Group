@@ -1,4 +1,4 @@
-import { Notification } from "../models/Notification.js";  
+import { Notification } from "../models/Notification.js";
 import { User } from "../models/User.js";  
 import { sendMail } from "../config/mailer.js";
 import { emitToUser } from "../sockets/socketHandler.js";  
