@@ -1,4 +1,4 @@
-import mongoose from "mongoose"; 
+import mongoose from "mongoose";
 import { Investment } from "../models/Investment.js";  
 import { Wallet } from "../models/Wallet.js";  
 import { Transaction } from "../models/Transaction.js";  
