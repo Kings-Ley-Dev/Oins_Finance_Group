@@ -1,4 +1,4 @@
-import "dotenv/config";   
+import "dotenv/config";
 import { connectDB } from "../config/db.js";  
 import { User } from "../models/User.js";
 import { Wallet } from "../models/Wallet.js";
