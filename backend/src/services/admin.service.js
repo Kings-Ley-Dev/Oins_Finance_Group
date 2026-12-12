@@ -1,4 +1,4 @@
-import { User } from "../models/User.js"; 
+import { User } from "../models/User.js";
 import { Wallet } from "../models/Wallet.js";  
 import { Investment } from "../models/Investment.js";  
 import { Transaction } from "../models/Transaction.js";  
