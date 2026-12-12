@@ -1,4 +1,4 @@
-import { Deposit } from "../models/Deposit.js";   
+import { Deposit } from "../models/Deposit.js";
 import { Withdrawal } from "../models/Withdrawal.js";   
 import { Transaction } from "../models/Transaction.js";  
 import { getOrCreateWallet } from "./investment.service.js";
