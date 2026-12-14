@@ -2,7 +2,7 @@ import { Router } from "express";
 import { listPlans, subscribe, portfolio, summary, earnings } from "../controllers/investment.controller.js";
 import { protect } from "../middleware/auth.middleware.js";
 import { validate } from "../middleware/validator.middleware.js";
-import { subscribeSchema } from "../validators/investment.validator.js";
+import { subscribeSchema } from "../validators/investment.validator.js"; 
 
 const router = Router();
 router.get("/plans", listPlans);
