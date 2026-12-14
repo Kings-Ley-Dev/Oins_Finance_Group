@@ -1,4 +1,4 @@
-import { Router } from "express";
+import { Router } from "express"; 
 import { deposit, markDepositPaid, deposits, withdraw, withdrawals, devConfirm } from "../controllers/payment.controller.js";
 import { protect } from "../middleware/auth.middleware.js";
 import { validate } from "../middleware/validator.middleware.js";
