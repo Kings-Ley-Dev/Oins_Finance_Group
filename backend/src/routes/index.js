@@ -1,7 +1,7 @@
 import { Router } from "express";
 import authRoutes from "./auth.routes.js";
 import userRoutes from "./user.routes.js";
-import investmentRoutes from "./investment.routes.js";
+import investmentRoutes from "./investment.routes.js"; 
 import paymentRoutes from "./payment.routes.js";
 import adminRoutes from "./admin.routes.js";
 
