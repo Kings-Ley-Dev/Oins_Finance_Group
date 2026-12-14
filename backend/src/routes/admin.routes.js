@@ -1,6 +1,6 @@
 import { Router } from "express";
-import * as c from "../controllers/admin.controller.js";
-import { protect, adminOnly } from "../middleware/auth.middleware.js";
+import * as c from "../controllers/admin.controller.js"; 
+import { protect, adminOnly } from "../middleware/auth.middleware.js"; 
 
 const router = Router();
 router.use(protect, adminOnly);
