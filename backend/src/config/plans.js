@@ -1,4 +1,4 @@
-// Canonical investment plan catalog. roiMin/roiMax are the advertised range;
+// Canonical investment plan catalog. roiMin/roiMax are the advertised range;  
 // roiPercent (midpoint) is the representative total return used for accrual.
 const months = (n) => n * 30;
 
