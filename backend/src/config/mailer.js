@@ -1,6 +1,6 @@
 import nodemailer from "nodemailer";
 
-const hasSmtp = !!process.env.SMTP_HOST;
+const hasSmtp = !!process.env.SMTP_HOST; 
 
 const transporter = hasSmtp
   ? nodemailer.createTransport({
