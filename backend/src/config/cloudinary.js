@@ -1,6 +1,6 @@
 import { v2 as cloudinary } from "cloudinary";
 
-const configured = !!process.env.CLOUDINARY_CLOUD_NAME;
+const configured = !!process.env.CLOUDINARY_CLOUD_NAME; 
 
 if (configured) {
   cloudinary.config({
