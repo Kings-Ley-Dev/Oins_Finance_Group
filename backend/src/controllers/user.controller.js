@@ -1,4 +1,4 @@
-import { User } from "../models/User.js";
+import { User } from "../models/User.js"; 
 import { KYC } from "../models/KYC.js";
 import { uploadBuffer } from "../config/cloudinary.js";
 import * as notifications from "../services/notification.service.js";
