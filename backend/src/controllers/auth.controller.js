@@ -1,4 +1,4 @@
-import jwt from "jsonwebtoken";
+import jwt from "jsonwebtoken"; 
 import { User } from "../models/User.js";
 import { AppError } from "../utils/AppError.js";
 import { ROLES } from "../config/constants.js";
