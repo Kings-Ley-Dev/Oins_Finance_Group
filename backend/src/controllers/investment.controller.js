@@ -1,4 +1,4 @@
-import * as service from "../services/investment.service.js";
+import * as service from "../services/investment.service.js"; 
 import { PLANS, roiLabel } from "../config/plans.js";
 
 export function listPlans(req, res) {
