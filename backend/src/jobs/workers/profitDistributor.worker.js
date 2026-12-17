@@ -6,7 +6,7 @@ import { Transaction } from "../../models/Transaction.js";
 import { dailyYield } from "../../utils/calculations.js";
 import { INVESTMENT_STATUS } from "../../config/constants.js";
 
-// Loops active investments and posts the daily yield to the append-only ledger,
+// Loops active investments and posts the daily yield to the append-only ledger,  
 // mirroring each posting as an `earning` transaction for the activity feed.
 export const profitDistributor = new Worker(
   "calculations",
