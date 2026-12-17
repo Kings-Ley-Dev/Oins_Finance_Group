@@ -1,4 +1,4 @@
-import "dotenv/config";
+import "dotenv/config"; 
 import { connectDB } from "../../config/db.js";
 import { registerSchedulers } from "../schedulers.js";
 import { profitDistributor } from "./profitDistributor.worker.js";
