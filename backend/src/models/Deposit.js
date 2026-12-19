@@ -1,5 +1,5 @@
-import mongoose from "mongoose";
-import { TX_STATUS } from "../config/constants.js"; 
+import mongoose from "mongoose"; 
+import { TX_STATUS } from "../config/constants.js";
 
 const depositSchema = new mongoose.Schema(
   {
