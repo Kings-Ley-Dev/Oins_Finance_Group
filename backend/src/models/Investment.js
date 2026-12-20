@@ -8,7 +8,7 @@ const investmentSchema = new mongoose.Schema(
     assetName: { type: String, required: true },
     icon: { type: String, default: "" },
     principal: { type: Number, required: true, min: 100 },
-    roiPercent: { type: Number, required: true }, // representative total return %
+    roiPercent: { type: Number, required: true }, // representative total return % 
     roiLabel: { type: String, default: "" },
     termDays: { type: Number, required: true },
     accrued: { type: Number, default: 0 },
