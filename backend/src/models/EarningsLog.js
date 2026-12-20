@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 
-// Append-only micro-ledger: one record per investment per day for the chart.
+// Append-only micro-ledger: one record per investment per day for the chart. 
 const earningsLogSchema = new mongoose.Schema(
   {
     user: { type: mongoose.Schema.Types.ObjectId, ref: "User", index: true },
