@@ -3,7 +3,7 @@ import mongoose from "mongoose";
 const settingsSchema = new mongoose.Schema(
   {
     key: { type: String, default: "global", unique: true },
-    maintenanceMode: { type: Boolean, default: false },
+    maintenanceMode: { type: Boolean, default: false }, 
     registrationOpen: { type: Boolean, default: true },
     withdrawalsEnabled: { type: Boolean, default: true },
     // Per-asset ROI overrides: { "ai-stock": { roiMin, roiMax } }
