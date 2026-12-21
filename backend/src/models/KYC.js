@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
 
 const docSchema = new mongoose.Schema(
-  { label: String, url: String, publicId: String },
+  { label: String, url: String, publicId: String }, 
   { _id: false }
 );
 
