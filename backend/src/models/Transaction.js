@@ -1,4 +1,4 @@
-import mongoose from "mongoose";
+import mongoose from "mongoose"; 
 import { TX_STATUS } from "../config/constants.js";
 
 const transactionSchema = new mongoose.Schema(
