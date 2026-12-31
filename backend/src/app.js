@@ -6,7 +6,7 @@ import cookieParser from "cookie-parser";
 import rateLimit from "express-rate-limit";
 import routes from "./routes/index.js";
 import webhookRoutes from "./routes/webhook.routes.js";
-import { notFound, errorHandler } from "./middleware/errorHandler.js";
+import { notFound, errorHandler } from "./middleware/errorHandler.js"; 
 
 const app = express();
 
