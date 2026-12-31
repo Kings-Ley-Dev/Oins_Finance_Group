@@ -10,7 +10,7 @@ import { notFound, errorHandler } from "./middleware/errorHandler.js";
 
 const app = express();
 
-// This looks past Namecheap's reverse proxy to get correct user IPs
+// This looks past Namecheap's reverse proxy to get correct user IPs 
 app.set("trust proxy", 1);
 
 app.use(helmet());
