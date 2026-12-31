@@ -6,7 +6,7 @@ dns.setServers(['8.8.8.8', '1.1.1.1']);
 import http from "http";
 import app from "./app.js";
 import { connectDB } from "./config/db.js";
-import { initSockets } from "./sockets/socketHandler.js"; 
+import { initSockets } from "./sockets/socketHandler.js";
 import { v2 as cloudinary } from "cloudinary";
 
 const PORT = process.env.PORT || 5000;  
